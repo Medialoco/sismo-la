@@ -72,6 +72,8 @@ points, 0 quakes against 4027 noises. Below them, the station's own audit over
 within reach and unseen. The pin is a downtown-LA placeholder; the dashboard is
 LAN-only and plots the real position.*
 
+This article explores another use for the Arduino UNO Q, the board used in Sismo-LA. [« Hey Arduino ! » : App Lab et IA sur Arduino UNO Q en quarante lignes](https://www.programmez.com/magazine/article/hey-arduino-app-lab-et-ia-sur-arduino-uno-q-en-quarante-lignes), *Programmez!* hors-série n°25 « I.A. », 2027-01, pp. 57-59.
+
 ## Terms used below
 
 Magnitude describes the size of an earthquake at its source. PGA describes the

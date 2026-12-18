@@ -76,6 +76,8 @@ un enregistrement à l’instant d’arrivée, 0 à portée et non vu. Le repèr
 placeholder du centre de Los Angeles ; ce tableau de bord reste sur le réseau
 local et affiche la position réelle.*
 
+Cet article présente un autre usage de l’Arduino UNO Q, la carte qui équipe Sismo-LA. [« Hey Arduino ! » : App Lab et IA sur Arduino UNO Q en quarante lignes](https://www.programmez.com/magazine/article/hey-arduino-app-lab-et-ia-sur-arduino-uno-q-en-quarante-lignes), *Programmez!* hors-série n°25 « I.A. », 2027-01, pp. 57-59.
+
 ## Vocabulaire
 
 Une magnitude décrit la taille du séisme à sa source. Le PGA décrit, lui,
